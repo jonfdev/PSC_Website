@@ -35,14 +35,15 @@ body {
 
 .page {
   @include breakpoint($large) {
-    float: inline-end;
-    width: calc(100% - #{$right-sidebar-width-narrow});
-    padding-inline-end: $right-sidebar-width-narrow;
+    // float: inline-end;
+    // width: calc(100% - #{$right-sidebar-width-narrow});
+    // padding-inline-end: $right-sidebar-width-narrow;
+    max-width: 65ch;
   }
 
   @include breakpoint($x-large) {
-    width: calc(100% - #{$right-sidebar-width});
-    padding-inline-end: $right-sidebar-width;
+    // width: calc(100% - #{$right-sidebar-width});
+    // padding-inline-end: $right-sidebar-width;
   }
 
   .page__inner-wrap {
@@ -65,7 +66,8 @@ body {
 }
 
 .page__title {
-  margin-top: 0;
+  margin-top: 2rem;
+  margin-bottom: 0rem;
   line-height: 1;
 
   a {

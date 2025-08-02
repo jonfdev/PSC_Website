@@ -7,19 +7,19 @@
   margin-bottom: 2em;
 
   @include breakpoint($large) {
-    float: inline-end;
-    width: calc(100% - #{$right-sidebar-width-narrow});
-    padding-inline-end: $right-sidebar-width-narrow;
+    // float: inline-end;
+    // width: calc(100% - #{$right-sidebar-width-narrow});
+    // padding-inline-end: $right-sidebar-width-narrow;
   }
 
   @include breakpoint($x-large) {
-    width: calc(100% - #{$right-sidebar-width});
-    padding-inline-end: $right-sidebar-width;
+    // width: calc(100% - #{$right-sidebar-width});
+    // padding-inline-end: $right-sidebar-width;
   }
 }
 
 .archive__item {
-  position: relative;
+  // position: relative;
 
   a {
     position: relative;
@@ -44,6 +44,7 @@
 }
 
 .archive__item-title {
+  position: relative;
   margin-bottom: 0.25em;
   font-family: $sans-serif-narrow;
   line-height: initial;
@@ -225,7 +226,7 @@
     }
 
     @include breakpoint($medium) {
-      max-height: 120px;
+      max-height: 300px;
     }
   }
 }

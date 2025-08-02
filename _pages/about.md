@@ -5,4 +5,4 @@ permalink: /about/
 author_profile: false
 ---
 
-Heyo
+Example content.
